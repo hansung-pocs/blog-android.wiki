@@ -2,4 +2,4 @@
 
 - [브런치](https://github.com/hansung-pocs/blog-android/wiki/브런치)
 - [하나의 이슈 처리 과정](https://github.com/hansung-pocs/blog-android/wiki/하나의-이슈-처리-과정)
-- [출시과정](https://github.com/hansung-pocs/blog-android/wiki/출시-과정)
+- [출시 과정](https://github.com/hansung-pocs/blog-android/wiki/출시-과정)
