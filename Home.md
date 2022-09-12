@@ -1,1 +1,1 @@
-Welcome to the blog-android wiki!
+안녕하세요 POCS 안드로이드 위키 페이지입니다. 개발 프로세스 문서를 관리하고 있습니다.
